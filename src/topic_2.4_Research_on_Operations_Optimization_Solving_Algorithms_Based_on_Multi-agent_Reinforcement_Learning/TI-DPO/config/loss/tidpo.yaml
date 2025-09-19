@@ -1,0 +1,10 @@
+# TIDPO loss parameters
+name: tidpo
+use_tidpo: True  
+if_tdpo2: false
+alpha: 0.5
+beta: 0.1
+gamma: 0.1
+alpha_triplet: 0.2
+reference_free: false
+enable_gradient_attribution: True
